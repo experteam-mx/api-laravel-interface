@@ -755,7 +755,7 @@ class InterfaceFBListener extends InterfaceBaseListener
             $paymentAdjustments->where('adjustment_type', 0)->count() > 0 &&
             ($payment['fixed_details']['register_tolerance'] ?? true)) {
             $tolerance = $paymentAdjustments->where('adjustment_type', 0)->first();
-            if (round(abs($tolerance['amount']), 2) != 0.00) {
+            if (round(abs($tolerance['amount']), 4) > 0.0050) {
                 $line++;
                 $allocationNumber = $this->formatStringLength($username, 18);
                 $itemText = $this->formatStringLength(" ", 50);
@@ -798,7 +798,7 @@ class InterfaceFBListener extends InterfaceBaseListener
             $paymentAdjustments->where('adjustment_type', 0)->count() > 0 &&
             ($payment['fixed_details']['register_tolerance'] ?? true)) {
             $tolerance = $paymentAdjustments->where('adjustment_type', 0)->first();
-            if (round(abs($tolerance['amount']), 2) != 0.00) {
+            if (round(abs($tolerance['amount']), 4) > 0.0050) {
                 $line++;
                 $allocationNumber = $this->formatStringLength($username, 18);
                 $itemText = $this->formatStringLength(" ", 50);
@@ -845,7 +845,7 @@ class InterfaceFBListener extends InterfaceBaseListener
             $paymentAdjustments->where('adjustment_type', 0)->count() > 0 &&
             ($payment['fixed_details']['register_tolerance'] ?? true)) {
             $tolerance = $paymentAdjustments->where('adjustment_type', 0)->first();
-            if (round(abs($tolerance['amount']), 2) != 0.00) {
+            if (round(abs($tolerance['amount']), 4) > 0.0050) {
                 $line++;
                 $allocationNumber = $this->formatStringLength($username, 18);
                 $itemText = $this->formatStringLength(" ", 50);
@@ -883,7 +883,7 @@ class InterfaceFBListener extends InterfaceBaseListener
             $paymentAdjustments->where('adjustment_type', 0)->count() > 0 &&
             ($payment['fixed_details']['register_tolerance'] ?? true)) {
             $tolerance = $paymentAdjustments->where('adjustment_type', 0)->first();
-            if (round(abs($tolerance['amount']), 2) != 0.00) {
+            if (round(abs($tolerance['amount']), 4) > 0.0050) {
                 $line++;
                 $allocationNumber = $this->formatStringLength($username, 18);
                 $itemText = $this->formatStringLength(" ", 50);
